@@ -1,13 +1,12 @@
-const grunt = require('grunt');
-const { expect, beforeAll, it } = require('@jest/globals');
+import grunt from 'grunt';
+import { expect, beforeAll, it } from 'vitest';
 
-const config = require('../Gruntfile');
+import config from '../Gruntfile';
 
 beforeAll(() => {
   config(grunt);
 });
 
-it('should register task correctly', (done) => {
+it('should register task correctly', () => {
   expect(grunt.task.exists('coffeelintr')).toBe(true);
-  done();
 });

@@ -16,8 +16,7 @@
   ],
   "scripts": {
     "lint": "oxlint . --ignore-path .gitignore",
-    "jest": "jest",
-    "test": "npm run jest && grunt",
+    "test": "vitest run && grunt",
     "prepare": "is-ci || husky"
   },
   "keywords": [
@@ -29,19 +28,18 @@
     "grunt": ">=1.0.0"
   },
   "dependencies": {
-    "@coffeelint/cli": "^5.2.11",
+    "@coffeelint/cli": "^5.2.15",
     "coffeelint-reporter": "^3.0.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
-    "@jest/globals": "^30.5.2",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "grunt": "~1.6.3",
     "husky": "^9.1.7",
     "is-ci": "^4.1.0",
-    "jest": "^30.5.2",
-    "lint-staged": "^17.6.0",
-    "oxlint": "^1.86.0",
-    "publint": "^0.3.25"
+    "lint-staged": "^17.7.1",
+    "oxlint": "^1.99.0",
+    "publint": "^0.3.25",
+    "vitest": "^5.1.2"
   }
 }
